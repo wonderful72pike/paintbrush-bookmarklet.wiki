@@ -1,0 +1,1 @@
+# [Paintbrush Bookmarklet Wiki](https://github.com/wonderful72pike/paintbrush-bookmarklet/blob/master/README.md) #
